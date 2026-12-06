@@ -49,7 +49,7 @@ I worked for [Toyota TM&S](https://www.linkedin.com/company/toyotaturkeymarketin
 
 ## Recently Played Games
 
-| Starbound | Fantasy Grounds VTT | Starfield |
-|-----------|---------------------|-----------|
-| [![Starbound](https://cdn.cloudflare.steamstatic.com/steam/apps/211820/header.jpg)](https://store.steampowered.com/app/211820/) | [![Fantasy Grounds VTT](https://cdn.cloudflare.steamstatic.com/steam/apps/1196310/header.jpg)](https://store.steampowered.com/app/1196310/) | [![Starfield](https://cdn.cloudflare.steamstatic.com/steam/apps/1716740/header.jpg)](https://store.steampowered.com/app/1716740/) |
-| 626 mins | 562 mins | 452 mins |
+| Fantasy Grounds VTT | Starbound | For The King |
+|---------------------|-----------|--------------|
+| [![Fantasy Grounds VTT](https://cdn.cloudflare.steamstatic.com/steam/apps/1196310/header.jpg)](https://store.steampowered.com/app/1196310/) | [![Starbound](https://cdn.cloudflare.steamstatic.com/steam/apps/211820/header.jpg)](https://store.steampowered.com/app/211820/) | [![For The King](https://cdn.cloudflare.steamstatic.com/steam/apps/527230/header.jpg)](https://store.steampowered.com/app/527230/) |
+| 1081 mins | 795 mins | 391 mins |
