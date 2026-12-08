@@ -52,4 +52,4 @@ I worked for [Toyota TM&S](https://www.linkedin.com/company/toyotaturkeymarketin
 | Fantasy Grounds VTT | Starbound | Sid Meier's Civilization VI |
 |---------------------|-----------|-----------------------------|
 | [![Fantasy Grounds VTT](https://cdn.cloudflare.steamstatic.com/steam/apps/1196310/header.jpg)](https://store.steampowered.com/app/1196310/) | [![Starbound](https://cdn.cloudflare.steamstatic.com/steam/apps/211820/header.jpg)](https://store.steampowered.com/app/211820/) | [![Sid Meier's Civilization VI](https://cdn.cloudflare.steamstatic.com/steam/apps/289070/header.jpg)](https://store.steampowered.com/app/289070/) |
-| 1081 mins | 884 mins | 339 mins |
+| 1081 mins | 996 mins | 339 mins |
