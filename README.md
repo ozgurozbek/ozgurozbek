@@ -49,7 +49,7 @@ I worked for [Toyota TM&S](https://www.linkedin.com/company/toyotaturkeymarketin
 
 ## Recently Played Games
 
-| Fantasy Grounds VTT | Starbound | Sid Meier's Civilization VI |
-|---------------------|-----------|-----------------------------|
-| [![Fantasy Grounds VTT](https://cdn.cloudflare.steamstatic.com/steam/apps/1196310/header.jpg)](https://store.steampowered.com/app/1196310/) | [![Starbound](https://cdn.cloudflare.steamstatic.com/steam/apps/211820/header.jpg)](https://store.steampowered.com/app/211820/) | [![Sid Meier's Civilization VI](https://cdn.cloudflare.steamstatic.com/steam/apps/289070/header.jpg)](https://store.steampowered.com/app/289070/) |
-| 956 mins | 599 mins | 487 mins |
+| Fantasy Grounds VTT | Sid Meier's Civilization VI | Starbound |
+|---------------------|-----------------------------|-----------|
+| [![Fantasy Grounds VTT](https://cdn.cloudflare.steamstatic.com/steam/apps/1196310/header.jpg)](https://store.steampowered.com/app/1196310/) | [![Sid Meier's Civilization VI](https://cdn.cloudflare.steamstatic.com/steam/apps/289070/header.jpg)](https://store.steampowered.com/app/289070/) | [![Starbound](https://cdn.cloudflare.steamstatic.com/steam/apps/211820/header.jpg)](https://store.steampowered.com/app/211820/) |
+| 956 mins | 487 mins | 474 mins |
