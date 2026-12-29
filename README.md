@@ -52,4 +52,4 @@ I worked for [Toyota TM&S](https://www.linkedin.com/company/toyotaturkeymarketin
 | Deep Rock Galactic | Fantasy Grounds VTT | The Witcher 3: Wild Hunt — Remastered |
 |--------------------|---------------------|---------------------------------------|
 | [![Deep Rock Galactic](https://cdn.cloudflare.steamstatic.com/steam/apps/548430/header.jpg)](https://store.steampowered.com/app/548430/) | [![Fantasy Grounds VTT](https://cdn.cloudflare.steamstatic.com/steam/apps/1196310/header.jpg)](https://store.steampowered.com/app/1196310/) | [![The Witcher 3: Wild Hunt — Remastered](https://cdn.cloudflare.steamstatic.com/steam/apps/292030/header.jpg)](https://store.steampowered.com/app/292030/) |
-| 723 mins | 600 mins | 226 mins |
+| 725 mins | 600 mins | 146 mins |
