@@ -52,4 +52,4 @@ I worked for [Toyota TM&S](https://www.linkedin.com/company/toyotaturkeymarketin
 | Deep Rock Galactic | Fantasy Grounds VTT | OpenTTD |
 |--------------------|---------------------|---------|
 | [![Deep Rock Galactic](https://cdn.cloudflare.steamstatic.com/steam/apps/548430/header.jpg)](https://store.steampowered.com/app/548430/) | [![Fantasy Grounds VTT](https://cdn.cloudflare.steamstatic.com/steam/apps/1196310/header.jpg)](https://store.steampowered.com/app/1196310/) | [![OpenTTD](https://cdn.cloudflare.steamstatic.com/steam/apps/1536610/header.jpg)](https://store.steampowered.com/app/1536610/) |
-| 969 mins | 600 mins | 126 mins |
+| 945 mins | 600 mins | 167 mins |
