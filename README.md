@@ -49,7 +49,7 @@ I worked for [Toyota TM&S](https://www.linkedin.com/company/toyotaturkeymarketin
 
 ## Recently Played Games
 
-| Deep Rock Galactic | Fantasy Grounds VTT | Wallpaper Engine |
-|--------------------|---------------------|------------------|
-| [![Deep Rock Galactic](https://cdn.cloudflare.steamstatic.com/steam/apps/548430/header.jpg)](https://store.steampowered.com/app/548430/) | [![Fantasy Grounds VTT](https://cdn.cloudflare.steamstatic.com/steam/apps/1196310/header.jpg)](https://store.steampowered.com/app/1196310/) | [![Wallpaper Engine](https://cdn.cloudflare.steamstatic.com/steam/apps/431960/header.jpg)](https://store.steampowered.com/app/431960/) |
-| 827 mins | 600 mins | 106 mins |
+| Deep Rock Galactic | Fantasy Grounds VTT | OpenTTD |
+|--------------------|---------------------|---------|
+| [![Deep Rock Galactic](https://cdn.cloudflare.steamstatic.com/steam/apps/548430/header.jpg)](https://store.steampowered.com/app/548430/) | [![Fantasy Grounds VTT](https://cdn.cloudflare.steamstatic.com/steam/apps/1196310/header.jpg)](https://store.steampowered.com/app/1196310/) | [![OpenTTD](https://cdn.cloudflare.steamstatic.com/steam/apps/1536610/header.jpg)](https://store.steampowered.com/app/1536610/) |
+| 969 mins | 600 mins | 126 mins |
